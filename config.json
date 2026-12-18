@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
+  "serverHost": "servidores.ceu.gg",
+  "serverPort": 25940,
   "botUsername": "MyBot",
   "botChunk": 1
 }
